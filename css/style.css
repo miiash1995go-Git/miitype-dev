@@ -2430,7 +2430,7 @@ body.portal-page .content-body table.setup-table td {
 }
 
 /* --- トップ改修（2026-12-06）：ヒーローボタンの文字が左から1文字ずつ跳ねる（1文字が戻ってから次が動く、鍵盤を順に打つ動き）。不要ならこのブロックごと削除で元に戻る --- */
-.hero-cta-btn__text .cta-char { display: inline-block; animation: cta-wave 3.6s ease-in-out infinite; }
+.hero-cta-btn__text .cta-char { display: inline-block; animation: cta-wave 3.6s cubic-bezier(0.25, 0.8, 0.35, 1) infinite; }
 .hero-cta-btn__text .cta-char:nth-child(1) { animation-delay: 0.0s; }
 .hero-cta-btn__text .cta-char:nth-child(2) { animation-delay: 0.3s; }
 .hero-cta-btn__text .cta-char:nth-child(3) { animation-delay: 0.6s; }
@@ -2444,8 +2444,8 @@ body.portal-page .content-body table.setup-table td {
 .hero-cta-btn__text .cta-char:nth-child(11) { animation-delay: 3.0s; }
 .hero-cta-btn__text .cta-char:nth-child(12) { animation-delay: 3.3s; }
 @keyframes cta-wave {
-    0%, 8%, 100% { transform: translateY(0); }
-    4% { transform: translateY(-4px); }
+    0%, 4.5%, 100% { transform: translateY(0); }
+    2.2% { transform: translateY(-4px); }
 }
     50% { transform: scale(1.04); box-shadow: 0px 16px 38px rgba(26, 54, 93, 0.45); }
 }
