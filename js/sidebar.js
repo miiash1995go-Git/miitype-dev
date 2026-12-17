@@ -15,6 +15,12 @@
     var category = aside.dataset.category || '';
     var currentPage = location.pathname.split('/').pop();
 
+    /* 「一覧を見る」はhubの記事一覧（2カラムのカード並び）へ直接飛ばす */
+    var moreLink = aside.querySelector('.sidebar-category__more');
+    if (moreLink && moreLink.getAttribute('href').indexOf('#') === -1) {
+        moreLink.setAttribute('href', moreLink.getAttribute('href') + '#dynamic-sitemap-index');
+    }
+
 
     /* SNSリンク：文字をアイコンだけに差し替える（2026-12-17 tak指示）
        HTMLは全ページ共通のまま、JSとCSSだけで完結させる。
