@@ -341,3 +341,12 @@ body.test-body.sidebar-page main > section.test-screen-container {
     background: #eef4f7;
     text-decoration: none;
 }
+
+/* 上端を中央部（記事枠）とそろえる（2026-12-17 tak指摘） */
+.sidebar-layout article.static-page { margin-top: 30px !important; }
+.sidebar { margin-top: 30px; }
+body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
+@media (max-width: 1024px) {
+    .sidebar { margin-top: 0; }
+    body.game-body .sidebar, body.test-body .sidebar { margin-top: 0; }
+}
