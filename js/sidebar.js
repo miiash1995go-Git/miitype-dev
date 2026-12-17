@@ -15,6 +15,40 @@
     var category = aside.dataset.category || '';
     var currentPage = location.pathname.split('/').pop();
 
+
+    /* SNSリンク：文字をアイコンだけに差し替える（2026-12-17 tak指示）
+       HTMLは全ページ共通のまま、JSとCSSだけで完結させる。
+       noteは公式ロゴ形状を無理に似せず、メモ帳のシンプルな形にする。 */
+    var snsIcons = {
+        'x.com': {
+            label: 'X（旧Twitter）',
+            svg: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.3l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg>'
+        },
+        'instagram.com': {
+            label: 'Instagram',
+            svg: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>'
+        },
+        'youtube.com': {
+            label: 'YouTube',
+            svg: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.5.4 7.8.4 7.8.4s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>'
+        },
+        'note.com': {
+            label: 'note',
+            svg: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4.5"/></svg>'
+        }
+    };
+
+    aside.querySelectorAll('.sidebar-profile__sns a').forEach(function (link) {
+        var host = '';
+        try { host = new URL(link.href).hostname.replace(/^www\./, ''); } catch (e) { return; }
+        var icon = snsIcons[host];
+        if (!icon) return;
+        link.innerHTML = icon.svg;
+        link.setAttribute('aria-label', icon.label);
+        link.setAttribute('title', icon.label);
+        link.classList.add('sidebar-profile__sns-icon');
+    });
+
     var systemPages = ['index.html', 'play.html', 'test.html', 'about.html', 'contact.html', 'privacy.html', ''];
 
     function hideDynamicBoxes() {

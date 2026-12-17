@@ -308,3 +308,36 @@ body.test-body.sidebar-page main > section.test-screen-container {
     margin-left: auto;
     margin-right: auto;
 }
+
+/* PR枠は準備中のため非表示（2026-12-17 tak指示）。アフィリエイト開始時にこの行を消す */
+.sidebar-pr { display: none; }
+
+/* プロフィールはサイドバー最下部（2026-12-17 tak指示） */
+.sidebar-profile { order: 99; }
+/* 依頼ボタンの文字折れ防止 */
+.sidebar-profile__request { font-size: 0.82rem; padding: 10px 4px; white-space: nowrap; }
+
+/* SNSリンクはアイコンだけ（2026-12-17 tak指示） */
+.sidebar-profile__sns {
+    gap: 10px;
+    align-items: center;
+}
+.sidebar-profile__sns-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #24506e;
+}
+.sidebar-profile__sns-icon svg {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+.sidebar-profile__sns-icon:hover {
+    color: #0e7c7b;
+    background: #eef4f7;
+    text-decoration: none;
+}
