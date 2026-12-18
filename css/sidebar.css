@@ -394,3 +394,6 @@ body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
 .sidebar-category { order: 3; }
 .sidebar-search { order: 4; }
 .sidebar-profile { order: 99; }
+
+/* おすすめ記事はimgを使うので人気記事用の::beforeを消す */
+.sidebar-recommend .sidebar-card::before { display: none; }
