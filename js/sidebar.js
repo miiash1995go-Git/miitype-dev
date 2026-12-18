@@ -22,6 +22,28 @@
     }
 
 
+
+    /* おすすめ記事（固定枠・JS管理 2026-12-18）
+       差し替えはこの配列だけを編集する。 */
+    var recommendItems = [
+        { href: 'column-typing-record.html', img: 'img/sidebar-recommend-record.jpg',
+          title: 'タイピング練習の記録表をExcelで作る' },
+        { href: 'guide-typing.html', img: 'img/sidebar-recommend-typing.jpg',
+          title: 'タイピングの基本と上達のコツ' }
+    ];
+    var popularBox = aside.querySelector('.sidebar-popular');
+    if (popularBox && !aside.querySelector('.sidebar-recommend')) {
+        var recBox = document.createElement('section');
+        recBox.className = 'sidebar-box sidebar-recommend';
+        recBox.innerHTML = '<h2 class="sidebar-box__title">おすすめ記事</h2>' +
+            recommendItems.map(function (it) {
+                return '<a class="sidebar-card" href="' + it.href + '">' +
+                    '<img src="' + it.img + '" alt="" style="flex:0 0 84px;width:84px;height:62px;object-fit:cover;border-radius:8px;">' +
+                    '<span class="sidebar-card__title">' + it.title + '</span></a>';
+            }).join('');
+        popularBox.after(recBox);
+    }
+
     /* SNSリンク：文字をアイコンだけに差し替える（2026-12-17 tak指示）
        HTMLは全ページ共通のまま、JSとCSSだけで完結させる。
        noteは公式ロゴ形状を無理に似せず、メモ帳のシンプルな形にする。 */

@@ -350,3 +350,47 @@ body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
     .sidebar { margin-top: 0; }
     body.game-body .sidebar, body.test-body .sidebar { margin-top: 0; }
 }
+
+/* プロフィール カバー化（2026-12-18 tak採用 案B） */
+.sidebar-profile { overflow: hidden; padding-top: 0; text-align: center; }
+.sidebar-profile::before {
+    content: "";
+    display: block;
+    height: 96px;
+    margin: 0 -18px;
+    background: url("../img/sidebar-profile-cover.jpg") center / cover no-repeat;
+}
+.sidebar-profile__head { flex-direction: column; margin-top: -34px; }
+.sidebar-profile__icon { width: 68px; height: 68px; border: 3px solid #fff; background: #fff; }
+.sidebar-profile__text { text-align: left; }
+.sidebar-profile__sns { justify-content: center; }
+
+/* 人気記事 小型化＋場面画像（2026-12-18 tak採用） */
+.sidebar-card {
+    flex-direction: row;
+    align-items: center;
+    aspect-ratio: auto;
+    padding: 10px;
+    gap: 12px;
+}
+.sidebar-card::before {
+    content: "";
+    flex: 0 0 84px;
+    width: 84px;
+    height: 62px;
+    border-radius: 8px;
+    background-position: center;
+    background-size: cover;
+}
+.sidebar-card[href*="column-interview"]::before { background-image: url("../img/sidebar-popular-interview.jpg"); }
+.sidebar-card[href*="column-vivant-typing"]::before { background-image: url("../img/sidebar-popular-vivant.jpg"); }
+.sidebar-card[href*="column-typing-speed"]::before { background-image: url("../img/sidebar-popular-speed.jpg"); }
+.sidebar-card__cat { display: none; }
+.sidebar-card__title { font-size: 0.88rem; line-height: 1.5; -webkit-line-clamp: 3; }
+
+/* 並び順：人気→おすすめ→カテゴリ→検索→プロフィール（2026-12-18） */
+.sidebar-popular { order: 1; }
+.sidebar-recommend { order: 2; }
+.sidebar-category { order: 3; }
+.sidebar-search { order: 4; }
+.sidebar-profile { order: 99; }
