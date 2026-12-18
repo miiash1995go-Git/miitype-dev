@@ -397,3 +397,6 @@ body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
 
 /* おすすめ記事はimgを使うので人気記事用の::beforeを消す */
 .sidebar-recommend .sidebar-card::before { display: none; }
+
+/* 依頼ボタンは条件未定のため非表示（2026-12-18 tak判断）。再開時はこの行を消す */
+.sidebar-profile__request { display: none; }
