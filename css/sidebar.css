@@ -473,3 +473,4 @@ body.index-page .new-article-announce { max-width: 1180px; margin-top: 0; margin
 /* News・記事一覧の文字収まり（2026-12-19） */
 .index-main .news-list, .index-main .article-list { font-size: .94rem; }
 .index-main .news-item a, .index-main .article-item a { line-height: 1.45; }
+.index-main .news-item, .index-main .article-item { font-size: .9rem !important; }
