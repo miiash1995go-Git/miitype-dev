@@ -410,3 +410,45 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
     .index-main { max-width: 100%; }
     .index-layout .sidebar { margin-top: 0; }
 }
+
+/* トップ調整（2026-12-19 tak指摘） */
+body.index-page #app { max-width: 1180px; }
+body.index-page .index-hero { width: 100%; max-width: 1180px; }
+body.index-page .hero-base-img { width: 100%; height: auto; }
+.index-main .section-container, .index-main .static-page { max-width: 100% !important; }
+.index-main .quick-custom-grid { grid-template-columns: 1fr 1fr; }
+.index-main img { max-width: 100%; height: auto; }
+.index-main .news-item, .index-main [class*="news"] a { white-space: normal !important; text-overflow: clip !important; }
+.new-article-announce { margin-top: 16px; }
+@media (max-width: 1024px) { .index-main .quick-custom-grid { grid-template-columns: 1fr; } }
+
+/* トップ再調整（2026-12-19夜 tak指摘への追補） */
+/* ヒーローは1180止まりにせず画面の端から端まで。ボタンは画像内の同じ位置に%で追従 */
+body.index-page { overflow-x: clip; }
+body.index-page .index-hero {
+    width: 100vw;
+    max-width: none;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-bottom: 24px;
+}
+body.index-page .hero-base-img { width: 100%; height: auto; }
+@media (min-width: 769px) {
+    body.index-page .index-hero__action-area { left: 19.5%; top: 71.4%; }
+}
+/* Newsピックアップはヒーローにくっつけず、本文幅にそろえる */
+body.index-page .new-article-announce { max-width: 1180px; margin-top: 0; margin-bottom: 40px; }
+/* 800幅の本文で3枚カードの文字が切れないよう折り返しを許可 */
+.index-main .map-step-card { min-width: 0; }
+.index-main .step-title-area { padding-right: 70px; }
+.index-main .step-title-area h3,
+.index-main .step-main-desc { white-space: normal; }
+.index-main .step-illust { width: 64px; }
+.index-main .step-benefit-item { gap: 8px; }
+.index-main .item-left { white-space: normal; }
+.index-main .item-right { white-space: normal; text-align: right; }
+/* News欄は横スクロール・途切れをやめて折り返す */
+.index-main .news-scroll-container { overflow-x: hidden; }
+.index-main .news-item { min-width: 0; }
+.index-main .news-content { min-width: 0; }
+.index-main .news-text { white-space: normal !important; overflow-wrap: anywhere; }
