@@ -452,3 +452,20 @@ body.index-page .new-article-announce { max-width: 1180px; margin-top: 0; margin
 .index-main .news-item { min-width: 0; }
 .index-main .news-content { min-width: 0; }
 .index-main .news-text { white-space: normal !important; overflow-wrap: anywhere; }
+
+/* STEPカード文字収まり（2026-12-19再修正：実クラスは map-step-card） */
+.index-main .map-step-card { padding-left: 14px; padding-right: 14px; }
+.index-main .step-illust { width: 54px; }
+.index-main .step-title-area { padding-right: 58px; }
+.index-main .step-title-area h3 { font-size: 1rem; white-space: nowrap; letter-spacing: -0.02em; }
+/* 説明文はイラストの下に来るので、右の余白分まで使って1行に収める */
+.index-main .step-main-desc { font-size: .72rem; width: calc(100% + 58px); }
+.index-main .step-benefit-item { gap: 4px; }
+.index-main .item-left { font-size: .78rem; white-space: nowrap; letter-spacing: -0.02em; }
+.index-main .item-right { font-size: .63rem; white-space: nowrap; letter-spacing: -0.02em; }
+@media (max-width: 1024px) {
+    .index-main .step-title-area h3,
+    .index-main .item-left,
+    .index-main .item-right { white-space: normal; }
+    .index-main .step-main-desc { width: auto; }
+}
