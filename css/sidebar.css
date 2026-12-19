@@ -489,3 +489,6 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .hero-html__title span{color:#2563eb}
 .hero-html__img{width:48%;height:auto;border-radius:12px}
 @media(max-width:768px){.hero-html{flex-direction:column}.hero-html__img{width:100%}.hero-html__title{font-size:2rem}}
+.hero-html__badge{color:#008282 !important;font-size:1rem}
+.hero-html__sub{color:#333;font-size:1.05rem;margin:16px 0 24px}
+.hero-html__title{font-weight:900}
