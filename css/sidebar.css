@@ -492,3 +492,4 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .hero-html__badge{color:#008282 !important;font-size:1rem}
 .hero-html__sub{color:#333;font-size:1.05rem;margin:16px 0 24px}
 .hero-html__title{font-weight:900}
+.hero-html__badge{background:#009696;color:#fff !important;font-size:1.1rem;padding:10px 22px;line-height:1.4}
