@@ -478,3 +478,5 @@ body.index-page .new-article-announce { max-width: 1180px; margin-top: 0; margin
 /* サイドバー上部を本文とそろえる（2026-12-19） */
 .sidebar-layout .sidebar { margin-top: 30px; }
 .index-layout .sidebar { margin-top: 30px; }
+body.index-page .index-hero { margin-top: 0; }
+body.index-page .index-hero__action-area { top: 82%; }
