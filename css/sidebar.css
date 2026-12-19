@@ -400,3 +400,13 @@ body.game-body .sidebar, body.test-body .sidebar { margin-top: 180px; }
 
 /* 依頼ボタンは条件未定のため非表示（2026-12-18 tak判断）。再開時はこの行を消す */
 .sidebar-profile__request { display: none; }
+
+/* トップ：ヒーロー全幅、その下800+300（2026-12-19） */
+body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
+.index-layout { align-items: flex-start; }
+.index-main { flex: 1 1 auto; width: 100%; max-width: 800px; min-width: 0; }
+.index-layout .sidebar { margin-top: 30px; }
+@media (max-width: 1024px) {
+    .index-main { max-width: 100%; }
+    .index-layout .sidebar { margin-top: 0; }
+}
