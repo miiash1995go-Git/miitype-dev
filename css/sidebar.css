@@ -494,3 +494,4 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .hero-html__title{font-weight:900}
 .hero-html__badge{background:#009696;color:#fff !important;font-size:1.1rem;padding:10px 22px;line-height:1.4}
 @media(max-width:768px){.hero-html .hero-cta-btn{display:none}}
+.sidebar-profile__sns a[href*="note.com"]{display:none}
