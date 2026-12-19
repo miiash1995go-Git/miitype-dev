@@ -474,3 +474,7 @@ body.index-page .new-article-announce { max-width: 1180px; margin-top: 0; margin
 .index-main .news-list, .index-main .article-list { font-size: .94rem; }
 .index-main .news-item a, .index-main .article-item a { line-height: 1.45; }
 .index-main .news-item, .index-main .article-item { font-size: .9rem !important; }
+
+/* サイドバー上部を本文とそろえる（2026-12-19） */
+.sidebar-layout .sidebar { margin-top: 30px; }
+.index-layout .sidebar { margin-top: 30px; }
