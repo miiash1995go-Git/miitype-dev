@@ -505,3 +505,7 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .hero-html{padding:20px 24px}
 .hero-html__img{max-height:320px;object-fit:cover}
 .hero-html__img{max-height:none;object-fit:contain}
+
+/* ヒーロー背景の繰り返し防止（2026-12-20）：スマホ縦積みで背景が2枚目に入り継ぎ目が出るため、引き伸ばさずcoverで1枚に収める */
+.hero-html { background-repeat: no-repeat; background-size: cover; }
+@media(max-width:768px){.hero-html{flex-direction:column}.hero-html__img{width:100%}.hero-html__sub{line-height:1.6}}
