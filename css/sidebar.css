@@ -504,3 +504,4 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .hero-html{width:auto;max-width:1200px;margin-left:auto;margin-right:auto;padding:32px 24px;background-size:1200px auto}
 .hero-html{padding:20px 24px}
 .hero-html__img{max-height:320px;object-fit:cover}
+.hero-html__img{max-height:none;object-fit:contain}
