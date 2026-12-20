@@ -497,3 +497,4 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 .sidebar-profile__sns a[href*="note.com"]{display:none}
 
 .hero-html{background:url('../img/hero-bg.jpg') center/cover #eef7f6}
+.hero-html{max-width:none;width:100vw;margin-left:calc(50% - 50vw);padding-left:max(24px,calc(50vw - 566px));padding-right:max(24px,calc(50vw - 566px))}
