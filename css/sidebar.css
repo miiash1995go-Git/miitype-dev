@@ -498,3 +498,5 @@ body.index-page .index-hero { max-width: 1180px; margin: 0 auto; }
 
 .hero-html{background:url('../img/hero-bg.jpg') center/cover #eef7f6}
 .hero-html{max-width:none;width:100vw;margin-left:calc(50% - 50vw);padding-left:max(24px,calc(50vw - 566px));padding-right:max(24px,calc(50vw - 566px))}
+.hero-html{padding-left:max(24px,calc((100vw - 1180px)/2));padding-right:max(24px,calc((100vw - 1180px)/2))}
+.hero-html__img{width:48%;flex-shrink:0}
